@@ -10,6 +10,7 @@
     - [NSJSONSerialization](https://developer.apple.com/library/ios/documentation/Foundation/Reference/NSJSONSerialization_Class/index.html#//apple_ref/doc/uid/TP40010946-CH1-SW10)
     - [NSData](https://developer.apple.com/library/ios/documentation/Cocoa/Reference/Foundation/Classes/NSData_Class/index.html)
 
+
 #### I searched the solution although it isn't solved yet.
 - [forum in Apple developer](https://forums.developer.apple.com/thread/3544)
 - [stackoverflow](http://stackoverflow.com/questions/31254725/transport-security-has-blocked-a-cleartext-http)
