@@ -11,7 +11,7 @@
     - [NSData](https://developer.apple.com/library/ios/documentation/Cocoa/Reference/Foundation/Classes/NSData_Class/index.html)
 
 
-#### I searched the solution although it isn't solved yet.
+#### I searched the solution.
 - [forum in Apple developer](https://forums.developer.apple.com/thread/3544)
 - [stackoverflow](http://stackoverflow.com/questions/31254725/transport-security-has-blocked-a-cleartext-http)
 
