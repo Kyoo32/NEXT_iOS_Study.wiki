@@ -6,7 +6,7 @@
 > NSData *jsonData = [NSData dataWithContentsOfURL:blogURL]; <br />
 > NSLog(@"%@", jsonData);
 
-- you can reference those libraries.
+- you can refer to those libraries.
     - [NSJSONSerialization](https://developer.apple.com/library/ios/documentation/Foundation/Reference/NSJSONSerialization_Class/index.html#//apple_ref/doc/uid/TP40010946-CH1-SW10)
     - [NSData](https://developer.apple.com/library/ios/documentation/Cocoa/Reference/Foundation/Classes/NSData_Class/index.html)
 
