@@ -4,3 +4,4 @@
 
 ### Issue
 - [[JsonAndNSAppTransportSecurity]]
+- [[UITapGestureRecognizer in code not Storyboard For tableCell]]
