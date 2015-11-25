@@ -1,4 +1,4 @@
-## Add tap gesture at custom cell in custom(again!) dynamic tableView
+## Add tap gesture at custom cell willreused in custom(again!) dynamic tableView
 
 ### 처음 시도했던 방법
 - (너무나 의심없이)
