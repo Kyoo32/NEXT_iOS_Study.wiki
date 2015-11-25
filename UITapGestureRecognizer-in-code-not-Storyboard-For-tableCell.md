@@ -18,7 +18,7 @@
 ### 경고 구글링 결과
 
 - swift코드가 많이 나온다. 전 아직 object-c인데요....;;
-- 그냥 구글이 강제한다고 한다.
+- 그냥 애플이 강제한다고 한다.
 
 > We can no longer add a single Gesture Recognizer to multiple views. Apple is now enforcing that rule. The Gesture Recognizer will now only be applied to the first view it finds, That's why your scrollviews fail to respond to gestures. [original](http://forum.cocos2d-objc.org/t/catastrophic-crash-involving-gesture-recognizer/17614/6)
 
