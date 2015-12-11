@@ -35,4 +35,10 @@
 2015-12-10 23:42:35.011 NearHoneyTip[4145:297801] log 1.5 : (null) <br/>
 2015-12-10 23:42:35.012 NearHoneyTip[4145:297801] uuid : (null) <br/>
 
- NSClassFromString 의도대로 작동안함
+### NSClassFromString 의도대로 작동안함
+
+* 원인 : build의 linker문제
+    - 참고 : [blog](http://bartysways.net/?p=398), [group discussion](https://groups.google.com/forum/#!topic/frank-discuss/XZYa-LypcNM)
+
+* 우리 팀의 해결방법
+    - ![untitle](https://cloud.githubusercontent.com/assets/7741862/11736684/729a4170-a014-11e5-8749-bbeb88815c4f.png)
