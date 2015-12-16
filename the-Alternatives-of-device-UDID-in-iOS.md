@@ -42,3 +42,5 @@
 
 * 우리 팀의 해결방법
     - ![untitle](https://cloud.githubusercontent.com/assets/7741862/11736684/729a4170-a014-11e5-8749-bbeb88815c4f.png)
+* 교수님 추천 방법
+    - ![general](https://cloud.githubusercontent.com/assets/7741862/11833842/14cc6114-a40a-11e5-8dd6-42605e7a3451.png)
