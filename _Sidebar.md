@@ -7,5 +7,5 @@
 - [[UITapGestureRecognizer in code not Storyboard For tableCell]]
 - [[the Alternatives of device UDID in iOS]]
 
-### [[Reference]]
+### Reference
 - [[pod]]
